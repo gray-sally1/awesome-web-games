@@ -55,6 +55,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 
 ## Multiplayer
 
+- [3x3eggs: Tidebird Island](https://play.3x3eggs.com/?lang=en) - Steal eggs from guarded nests and hatch island animals, alone or with friends.
 - [Agar.io](https://agar.io/) - Eat cells and outgrow rivals in the .io game that launched a thousand clones.
 - [Slither.io](https://slither.io/) - Snake meets MMO: outmaneuver other players to become the longest snake.
 - [Diep.io](https://diep.io/) - Tank combat in a 2D arena with deep upgrade trees; solo or team modes.
