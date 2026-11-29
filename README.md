@@ -32,6 +32,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Globle](https://globle-game.com) - A daily geography guessing game: find the mystery country with proximity hints.
 - [Worldle](https://worldle.teuteuf.fr) - Guess the country from its silhouette in six tries, with distance and direction clues.
 - [Framed](https://framed.wtf) - Guess the movie from a single frame, with new stills revealed after each miss.
+- [NBA Krillion](https://guessnbaplayer.com/play/nba-krillion) - Find less common valid NBA players in seven daily prompts and score longer shots.
 - [Redactle](https://redactle.net) - Guess a Wikipedia article from its fully redacted text; each solved word unmasks the page.
 
 ## Arcade
