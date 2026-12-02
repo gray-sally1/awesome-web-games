@@ -18,6 +18,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 
 - [2048](https://play2048.co) - The classic sliding-tile number puzzle; join tiles to reach 2048.
 - [0h n0](https://0hn0.com) - A minimalist binary logic puzzle: fill the grid with red and blue tiles under three simple rules.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - A physics bridge-building simulation with timber, rope, iron, and steel, live stress colours, slow-motion break replays, 60 railway levels, daily level, sandbox, and editor.
 - [The Password Game](https://neal.fun/password-game/) - A puzzle game about creating a password, with rules that escalate into delightful absurdity.
 - [Infinite Craft](https://infinite-craft.com/) - An endless crafting sandbox where you combine elements to discover new ones.
 - [Little Alchemy 2](https://littlealchemy2.com/) - Combine base elements to discover hundreds of items in this charming crafting puzzle.
@@ -41,6 +42,8 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Google Snake](https://www.google.com/fbx?fbx=snake_arcade) - Google's polished take on the classic Snake, with multiple modes and settings.
 - [Subway Surfers](https://poki.com/en/g/subway-surfers) - The iconic endless runner: dodge trains and collect coins.
 - [Run 3](https://player03.com/) - Run and jump through tunnels in space in this beloved endless runner.
+- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - An arena brawler where you only move while a chained iron ball swings itself across 26 upgrade cards, 8 waves plus the Scarecrow King, and 10 nights.
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - A space survivor-like roguelite where orbiting worlds whip around as weapons and fire alignment beams across 5 epochs, 5 bosses, daily runs, and endless mode.
 - [Stickman Hook](https://poki.com/en/g/stickman-hook) - Swing a stickman through physics-based levels with a single tap.
 
 ## Idle / Incremental
