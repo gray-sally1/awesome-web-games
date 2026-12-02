@@ -56,6 +56,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 ## Multiplayer
 
 - [Agar.io](https://agar.io/) - Eat cells and outgrow rivals in the .io game that launched a thousand clones.
+- [CheckersClub](https://checkersclub.com/) - Play casual online checkers without mandatory sign-up, challenge friends, face computer opponents, or solve puzzles across several draughts variants.
 - [Slither.io](https://slither.io/) - Snake meets MMO: outmaneuver other players to become the longest snake.
 - [Diep.io](https://diep.io/) - Tank combat in a 2D arena with deep upgrade trees; solo or team modes.
 - [Tetr.io](https://tetr.io/) - Modern competitive Tetris with ranked matchmaking, played entirely in the browser.
