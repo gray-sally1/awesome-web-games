@@ -21,6 +21,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [The Password Game](https://neal.fun/password-game/) - A puzzle game about creating a password, with rules that escalate into delightful absurdity.
 - [Infinite Craft](https://infinite-craft.com/) - An endless crafting sandbox where you combine elements to discover new ones.
 - [Little Alchemy 2](https://littlealchemy2.com/) - Combine base elements to discover hundreds of items in this charming crafting puzzle.
+- [Play Color by Number](https://playcolorbynumber.com/) - Browser-local pixel and smooth vector color-by-number puzzle studio with 128 puzzles, photo converter, and printable PDF worksheets.
 - [Web Sudoku](https://www.websudoku.com/) - The long-running home of online Sudoku, with difficulties from easy to evil.
 - [Gridland](https://gridland.doublespeakgames.com/) - A match-3 puzzle fused with survival: build by day, defend by night.
 
