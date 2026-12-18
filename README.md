@@ -33,6 +33,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Worldle](https://worldle.teuteuf.fr) - Guess the country from its silhouette in six tries, with distance and direction clues.
 - [Framed](https://framed.wtf) - Guess the movie from a single frame, with new stills revealed after each miss.
 - [Redactle](https://redactle.net) - Guess a Wikipedia article from its fully redacted text; each solved word unmasks the page.
+- [3Pick2](https://3pick2.com) - A daily "pick 2, drop 1" dilemma game: choose two of three options, each hiding a catch, then get a sarcastic roast and a plot twist.
 
 ## Arcade
 
