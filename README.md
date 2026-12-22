@@ -33,6 +33,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Worldle](https://worldle.teuteuf.fr) - Guess the country from its silhouette in six tries, with distance and direction clues.
 - [Framed](https://framed.wtf) - Guess the movie from a single frame, with new stills revealed after each miss.
 - [Redactle](https://redactle.net) - Guess a Wikipedia article from its fully redacted text; each solved word unmasks the page.
+- [Rivallion](https://www.rivallion.com/) - Name a Marvel Rivals hero, costume or ability for each of seven timed daily prompts; rarer correct answers score more.
 
 ## Arcade
 
