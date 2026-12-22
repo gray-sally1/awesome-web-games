@@ -52,6 +52,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Trimps](https://trimps.github.io/) - A deep incremental about leading tiny creatures through zones and challenges.
 - [Kittens Game](https://kittensgame.com/) - A village-management incremental with surprising depth, from the stone age to space.
 - [Antimatter Dimensions](https://ivark.github.io/) - A prestige-layer-heavy incremental about producing antimatter across dimensions.
+- [Wonderlings](https://i18n.koudaiclick.com/) - Aim your throws to catch creatures and build a six-member party that keeps battling offline for a limited time.
 
 ## Multiplayer
 
