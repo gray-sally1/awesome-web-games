@@ -36,6 +36,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 
 ## Arcade
 
+- [Bopbop](https://www.bopbop.toys/) - Tap or drag to pop bubbles, clean rugs and hatch chicks in a collection of single-player browser games.
 - [Celeste Classic](https://mattmakesgames.itch.io/celesteclassic) - The original PICO-8 prototype of Celeste: a tight, challenging precision platformer.
 - [Chrome T-Rex](https://elgoog.im/t-rex/) - The offline dinosaur endless runner, playable in your browser anytime.
 - [Google Snake](https://www.google.com/fbx?fbx=snake_arcade) - Google's polished take on the classic Snake, with multiple modes and settings.
