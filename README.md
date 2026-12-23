@@ -71,6 +71,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Lexulous](https://www.lexulous.com/) - Scrabble-style word battles against friends or the computer; guest play supported.
 - [Semantle](https://semantle.com/) - Guess the secret word using semantic similarity hints.
 - [The Wiki Game](https://www.thewikigame.com/) - Race from one Wikipedia article to another using only links; daily challenges included.
+- [TrioNine](https://trionine.day/) - A free daily word puzzle where you sort nine words into three groups of three.
 
 ## Contributing
 
